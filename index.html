@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build a Multi-Section Responsive Page Using Grid</title>
+ 
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+
+  .container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;
+    padding: 10px;
+  }
+  
+
+  .header, .footer {
+    flex-basis: 100%;  
+    background-color: #e0e0e0;
+    border: 1px solid #bbb;
+    padding: 40px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    text-align: center;
+
+  }
+  
+
+  .sidebar {
+    width: 200px;
+    background-color: #e0e0e0;
+    border: 1px solid #bbb;
+    padding: 10px;
+    margin-bottom: 10px;
+    height: 650px;
+    text-align: center;
+    
+  }
+  
+  .main {
+    flex: 3 1 400px; 
+    background-color: #e0e0e0;
+    border: 1px solid #bbb;
+    padding: 100px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+
+  .sub-content {
+    display: flex;
+    gap: 10px;
+    padding: 100px;
+  }
+  
+  .sub-content div {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #bbb;
+    padding: 100px;
+    width: 100px;
+
+  }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">Header</div>
+    <div class="sidebar">Sidebar</div>
+    <div class="main">
+      Main Content
+      <div class="sub-content">
+        <div>Sub Content 1</div>
+        <div>Sub Content 2</div>
+      </div>
+    </div>
+    <div class="footer">Footer</div>
+  </div>
+</body>
+</html>
